@@ -1,11 +1,19 @@
 
-
 /* General page styling */
+html, body {
+    min-height: 100%;
+    margin: 0;
+}
+
 body {
     font-family: Arial, sans-serif;
     background-color: #f2f5f9;
-    margin: 0;
     padding: 0;
+
+    /* Sticky footer layout */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 /* Header styling */
@@ -23,6 +31,9 @@ header {
     flex-wrap: wrap;
     gap: 20px;
     padding: 30px;
+
+    /* Take available space */
+    flex: 1;
 }
 
 /* Individual course sections */
@@ -60,6 +71,8 @@ footer {
     color: white;
     text-align: center;
     padding: 15px;
+
+    /* Push footer to bottom */
     margin-top: auto;
 }
 
